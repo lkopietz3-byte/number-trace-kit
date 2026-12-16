@@ -1,5 +1,7 @@
 # number-trace-kit
 
+**[Try it in your browser →](https://honestykits.com/#number-trace-kit)** · Part of [honesty kits](https://github.com/lkopietz3-byte/honesty-kits), a family of small checks for the claims an AI product makes.
+
 This README is long, and npm cuts it off partway. If the page stops early, read the [full version on GitHub](https://github.com/lkopietz3-byte/number-trace-kit/blob/main/README.md).
 
 Does every number in an AI answer appear in the evidence it was given, and do the rows add up to the printed total? (Numbers written as words are not read.)
